@@ -1,8 +1,8 @@
 {
-  "app_version": "1.6.3",
+  "app_version": "1.6.4",
   "mandatory": false,
-  "app_sha256": "da3c1e8b95d0a99dca5f98d990d42a999d8fe34e47b457a1c0f023283512044d",
-  "app_size": 99652793,
+  "app_sha256": "62416e19c7029e058e93cbd1fc0f2fd840fa80e314561e257fdfb6e316ab3a38",
+  "app_size": 99675330,
   "model": {
     "id": "v5c",
     "label": "v5c",
@@ -117,6 +117,6 @@
       }
     }
   ],
-  "notes": "Wersja 1.6.3: poprawka porównania Przed | Po po powiększaniu (×1, ×2, ×4) – po stronie Przed zawsze widać teraz oryginalne zdjęcie zamiast obrazu po powiększeniu przed odszumianiem.",
+  "notes": "Wersja 1.6.4: sekcja Powiększanie (×1, ×2, ×4) jest widoczna na każdym komputerze i pozwala jednym kliknięciem pobrać model Kandinsky ImageSR 2.0 (4,0 GB) oraz izolowane środowisko PyTorch CUDA.",
   "app_url": "https://situus.pl/odszumianie/model/Odszumianie.exe"
 }
